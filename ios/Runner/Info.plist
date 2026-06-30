@@ -29,7 +29,7 @@
 			<string>Editor</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
-				<string>dev.badungkab.integration-keycloak</string>
+				<string>com.example.flutter-keycloak</string>
 			</array>
 		</dict>
 	</array>

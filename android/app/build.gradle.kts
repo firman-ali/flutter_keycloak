@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "dev.badungkab.integration_keycloak"
+    namespace = "com.example.flutter_keycloak"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -16,7 +16,7 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "dev.badungkab.integration_keycloak"
+        applicationId = "com.example.flutter_keycloak"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
@@ -24,7 +24,7 @@ android {
         versionCode = flutter.versionCode
         versionName = flutter.versionName
         manifestPlaceholders["appAuthRedirectScheme"] =
-            "dev.badungkab.integration-keycloak"
+            "com.example.flutter-keycloak"
     }
 
     buildTypes {

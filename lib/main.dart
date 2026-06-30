@@ -41,7 +41,7 @@ class _LoginPageState extends State<LoginPage> {
   static const _appAuth = FlutterAppAuth();
   static const _storage = FlutterSecureStorage();
   static const _redirectUrl =
-      'dev.badungkab.integration-keycloak:/oauthredirect';
+      'com.example.flutter-keycloak:/oauthredirect';
   static const _scopes = <String>['openid', 'profile', 'email'];
   static const _accessTokenKey = 'access_token';
   static const _refreshTokenKey = 'refresh_token';
